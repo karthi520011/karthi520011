@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Bhargava Karthikeya 
 
-<!--
-**karthi520011/karthi520011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student | 💻 Aspiring Software Engineer | 🚀 Problem Solver  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🎓 Studying **CSE Bachelors**  
+- 🌱 Currently learning **(Web Development)**  
+- 🛠 Interested in **(Web Dev, AI,Robotics.)**  
+- 📈 Always improving my problem-solving skills  
+
+---
+
+## 🧰 Tech Stack
+**Languages:**  
+- C / C++ / Python / Java
+---
+---
